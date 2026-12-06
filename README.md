@@ -1,30 +1,38 @@
-const axios = require("axios");
-const fs = require("fs");
+# NGOCTIEN20 · TIEN404
 
-const getQuote = async () => {
-  try {
-    const { data } = await axios.get("https://quotes.rest/qod?language=en&quot;);
-    const quote = data.contents.quotes[0].quote;
-    const author = data.contents.quotes[0].author;
+**AI · Automation · Software Development**
 
-    console.log("new quote", `"${quote}"`);
+Building practical digital products and exploring intelligent automation.
 
-    return {
-      quote,
-      author,
-    };
-  } catch (err) {
-    console.error(err.message);
-    return {};
-  }
-};
+[Portfolio](https://ngoctien20.io.vn) · [GitHub](https://github.com/ngoctien20)
 
-const generate = async () => {
-  const { quote, author } = await getQuote();
+---
 
-  if (!quote) return;
+## Project universe
 
-  fs.writeFileSync("README.md", `_**${quote}**_\n\n${author}`);
-};
+| Project | Focus |
+| --- | --- |
+| TIEN404 AI | Conversational commerce and merchant tools |
+| TIEN404 Trading | Quantitative research and paper trading |
+| TIEN404 Camera | Intelligent camera timelines |
+| TIEN404 Notification | Intelligent notification organization |
+| TIEN404 HOT | Information discovery |
+| TIEN404 SmartThing | Personal intelligence across devices |
+| TIEN404 AI OS | Agent orchestration and workflow coordination |
+| NGOCTIEN20 BIO | Personal portfolio and creative media |
 
-generate();
+Projects are in development or testing; this list does not imply commercial availability.
+
+## Technologies explored
+
+`Python` · `TypeScript` · `React` · `PostgreSQL` · `Supabase` · `Cloudflare` · `n8n` · `GitHub`
+
+## Development principles
+
+- Mobile-first experiences and practical automation.
+- Privacy, evidence-based testing and clear release gates.
+- Human approval for sensitive actions.
+
+---
+
+**Build. Test. Learn. Improve.**
