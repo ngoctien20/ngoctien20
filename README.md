@@ -1,3 +1,5 @@
+![NGOCTIEN20 — TIEN404](assets/identity-banner.svg)
+
 # NGOCTIEN20 · TIEN404
 
 **AI · Automation · Software Development**
